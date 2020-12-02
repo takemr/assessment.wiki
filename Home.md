@@ -4,3 +4,7 @@
 
 r4tegijetoigjioio
 ## tgeg
+
+[こちら](Results)
+
+[コチラです](Results)
