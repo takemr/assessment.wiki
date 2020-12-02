@@ -1,4 +1,3 @@
-elcome to the assessment wiki!
 #aaa
 ###使い方
 使い方です
